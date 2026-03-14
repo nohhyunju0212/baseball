@@ -26,7 +26,12 @@
                 // 승win 무draw 패loss 승률wpct 게임차gb 연속streak
                 ele[0].innerText =i+1;
                 ele[0].style.fontWeight = "bold"; 
-                ele[1].innerText = names[i];
+                ele[1].innerHTML = `<img src="${i+1}.png" width="35px" height="35px" 
+                style="
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;  
+                ">${names[i]}`;
                 ele[2].innerText = what.game;
                 ele[3].innerText = what.win;
                 ele[4].innerText = what.draw;
@@ -45,6 +50,9 @@
 
             
         })
+        function ha(){
+            alert("새 페이지는 아직 만들지 않았습니다.")
+        }
     </script>
     <style>
         .header{
@@ -76,13 +84,14 @@
             
             
         }
-        .up>div, .middle>div, .down>div,.cen>div>div>div{
+        .up>div, .middle>div, .down>div,.cen>div{
             width: 70px;
             height: 100%;
             display: flex;
             align-items: center;
             justify-content: flex-start;
-            background-color: rgba(204, 36, 36, 0);
+            background-color: rgba(212, 37, 37, 0);
+
         }
         .cen{
             display: flex;
@@ -117,7 +126,15 @@
             text-align: center;
         }
         .team{
+            display: flex;
             text-align: left;
+            justify-content: flex-start;
+            align-items: center;
+        }
+        .fimg{
+
+            width: 10px;
+            background-color: rgb(255, 43, 43);
         }
         .tmdfbf{
             background-color: rgb(244,248,255);
@@ -129,47 +146,40 @@
     <div class="header">
         <div class="Middle">
             <div class="up">
-                <div style="width: 100px;">D 스포츠</div>
-                <div>뉴스</div>
-                <div>연예</div>
-                <div>날씨</div>
+                <div onclick="ha()" style="width: 100px;">D 스포츠</div>
+                <div onclick="ha()">뉴스
+                </div>
+                <div onclick="ha()">연예</div>
+                <div onclick="ha()">날씨</div>
             </div>
             <div class="middle">
-                <div>홈</div>
-                <div>축구</div>
-                <div>해외축구</div>
-                <div>야구</div>
-                <div>해외야구</div>
-                <div>골프</div>
-                <div>농구</div>
-                <div>배구</div>
-                <div>일반</div>
-                <div>핸드볼</div>
-                <div>e-스포츠</div>
+                <div onclick="ha()">홈</div>
+                <div onclick="ha()">축구</div>
+                <div onclick="ha()">해외축구</div>
+                <div onclick="ha()">야구</div>
+                <div onclick="ha()">해외야구</div>
+                <div onclick="ha()">골프</div>
+                <div onclick="ha()"> 농구</div>
+                <div onclick="ha()">배구</div>
+                <div onclick="ha()">일반</div>
+                <div onclick="ha()">핸드볼</div>
+                <div onclick="ha()">e-스포츠</div>
             </div>
             
             <div class="down">
-                <div>뉴스</div>
-                <div>영상</div>
-                <div>일정</div>
-                <div>순위</div>
-                <div>팀/선수</div>
-                <div>테이블</div>
+                <div onclick="ha()">뉴스</div>
+                <div onclick="ha()">영상</div>
+                <div onclick="ha()">일정</div>
+                <div onclick="ha()">순위</div>
+                <div onclick="ha()">팀/선수</div>
+                <div onclick="ha()">테이블</div>
             </div>
             
             
 
         </div>      
     </div>
-    <div class="cen">
-        <div class="middle" style="height: 100%;">
-            <div  style="height:30px; display: flex;">
-                <div >KBO리그</div>
-                <div style="width: 200px;">퓨처스리그</div>
-            </div>
-            
-        </div>
-    </div>
+
     <div class="cen" style="margin-top: 30px;">
         <div>
             <div  style="height:50px; justify-content: center;"">
@@ -197,6 +207,7 @@
                 <tbody style="height: 40px;">
                     <tr>
                         <td></td>
+                     
                         <td class="team"></td>
                         <td></td>
                         <td></td>
